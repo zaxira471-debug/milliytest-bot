@@ -1,0 +1,9 @@
+services:
+  milliytest-bot:
+    build: .
+    container_name: milliytest-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
